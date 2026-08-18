@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    >
+
+    <meta
+        name="description"
+        content="A private digital love letter from Shareef to Rijutha."
+    >
+
+    <meta name="theme-color" content="#080305">
+
+    <title>For Rijutha ❤️ — From Shareef</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =========================================================
+         BACKGROUND
+    ========================================================== -->
+
+    <div class="background" aria-hidden="true">
+        <div class="gradient-orb orb-one"></div>
+        <div class="gradient-orb orb-two"></div>
+        <div class="gradient-orb orb-three"></div>
+
+        <div class="smoke smoke-one"></div>
+        <div class="smoke smoke-two"></div>
+
+        <div id="particleField"></div>
+        <div id="floatingHearts"></div>
+        <div id="petalField"></div>
+    </div>
+
+    <div class="vignette" aria-hidden="true"></div>
+
+    <!-- =========================================================
+         APPLICATION
+    ========================================================== -->
+
+    <main id="app">
+
+        <!-- =====================================================
+             OPENING SCREEN
+        ====================================================== -->
+
+        <section
+            id="openingScreen"
+            class="screen opening-screen active"
+            aria-labelledby="openingTitle"
+        >
+
+            <div class="opening-content">
+
+                <div class="opening-symbol" aria-hidden="true">
+                    <span></span>
+                    ♥
+                </div>
+
+                <p class="eyebrow">A private little world</p>
+
+                <h1 id="openingTitle">
+                    For Rijutha <span class="red-heart">❤️</span>
+                </h1>
+
+                <div class="title-line"></div>
+
+                <p class="opening-text">
+                    There are some things I've kept in my heart...
+                </p>
+
+                <p class="opening-subtext">
+                    Tonight, I just want to let you read them.
+                </p>
+
+                <button
+                    id="fromHeartBtn"
+                    class="premium-button primary-button ripple-button heartbeat-button"
+                    type="button"
+                    aria-label="Open the letters from my heart"
+                >
+                    <span>FROM MY HEART</span>
+                    <span aria-hidden="true">❤️</span>
+                </button>
+
+                <p class="small-note">
+                    Made quietly, honestly, and with care.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             LETTER MENU
+        ====================================================== -->
+
+        <section
+            id="menuScreen"
+            class="screen menu-screen"
+            aria-labelledby="menuTitle"
+            hidden
+        >
+
+            <div class="menu-container">
+
+                <header class="section-heading">
+
+                    <p class="eyebrow">For you, Rijutha</p>
+
+                    <h2 id="menuTitle">
+                        A Few Things I Wanted
+                        <span>To Know</span>
+                    </h2>
+
+                    <p>
+                        Take your time. Read them whenever you're ready.
+                    </p>
+
+                </header>
+
+
+                <div class="letter-grid">
+
+                    <!-- UNTOLD -->
+
+                    <button
+                        class="letter-card ripple-button"
+                        type="button"
+                        data-letter="untold"
+                        aria-label="Open The Things I Never Said"
+                    >
+
+                        <span class="card-number">01</span>
+
+                        <span class="card-icon" aria-hidden="true">
+                            ♡
+                        </span>
+
+                        <span class="card-content">
+                            <strong>UNTOLD ❤️</strong>
+                            <small>
+                                Things I never knew how to say.
+                            </small>
+                        </span>
+
+                        <span class="card-arrow" aria-hidden="true">
+                            →
+                        </span>
+
+                    </button>
+
+
+                    <!-- SORRY -->
+
+                    <button
+                        class="letter-card ripple-button"
+                        type="button"
+                        data-letter="sorry"
+                        aria-label="Open I'm Sorry For The Past"
+                    >
+
+                        <span class="card-number">02</span>
+
+                        <span class="card-icon" aria-hidden="true">
+                            ◇
+                        </span>
+
+                        <span class="card-content">
+                            <strong>SORRY FOR THE PAST</strong>
+                            <small>
+                                For the things I wish I had handled differently.
+                            </small>
+                        </span>
+
+                        <span class="card-arrow" aria-hidden="true">
+                            →
+                        </span>
+
+                    </button>
+
+
+                    <!-- PROMISES -->
+
+                    <button
+                        class="letter-card ripple-button"
+                        type="button"
+                        data-letter="promises"
+                        aria-label="Open My Promises"
+                    >
+
+                        <span class="card-number">03</span>
+
+                        <span class="card-icon" aria-hidden="true">
+                            ∞
+                        </span>
+
+                        <span class="card-content">
+                            <strong>MY PROMISES</strong>
+                            <small>
+                                Things I want my actions to prove.
+                            </small>
+                        </span>
+
+                        <span class="card-arrow" aria-hidden="true">
+                            →
+                        </span>
+
+                    </button>
+
+
+                    <!-- FINAL -->
+
+                    <button
+                        class="letter-card final-card ripple-button"
+                        type="button"
+                        data-letter="final"
+                        aria-label="Open The Final Letter"
+                    >
+
+                        <span class="final-glow" aria-hidden="true"></span>
+
+                        <span class="card-number">04</span>
+
+                        <span class="card-icon" aria-hidden="true">
+                            ♥
+                        </span>
+
+                        <span class="card-content">
+                            <strong>FINAL LETTER ❤️</strong>
+                            <small>
+                                The words I wanted you to read most.
+                            </small>
+                        </span>
+
+                        <span class="card-arrow" aria-hidden="true">
+                            →
+                        </span>
+
+                    </button>
+
+
+                    <!-- JUST FOR YOU -->
+
+                    <button
+                        id="justForYouBtn"
+                        class="letter-card special-card ripple-button"
+                        type="button"
+                        aria-label="Open Just For You heart experience"
+                    >
+
+                        <span class="special-stars" aria-hidden="true">
+                            ✦
+                        </span>
+
+                        <span class="card-number">05</span>
+
+                        <span class="card-icon" aria-hidden="true">
+                            ♡
+                        </span>
+
+                        <span class="card-content">
+                            <strong>JUST FOR YOU ❤️</strong>
+                            <small>
+                                This one doesn't need a password.
+                            </small>
+                        </span>
+
+                        <span class="card-arrow" aria-hidden="true">
+                            →
+                        </span>
+
+                    </button>
+
+                </div>
+
+
+                <p class="menu-footer">
+                    No expectations. Just words from one heart.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             LETTER SCREEN
+        ====================================================== -->
+
+        <section
+            id="letterScreen"
+            class="screen letter-screen"
+            hidden
+            aria-labelledby="letterTitle"
+        >
+
+            <div class="reading-progress-container">
+                <div
+                    id="readingProgress"
+                    class="reading-progress"
+                ></div>
+            </div>
+
+
+            <div class="letter-navigation">
+
+                <button
+                    id="letterBackBtn"
+                    class="minimal-button ripple-button"
+                    type="button"
+                >
+                    ← Back
+                </button>
+
+                <span id="letterCounter">
+                    A letter from Shareef
+                </span>
+
+                <button
+                    id="letterCloseBtn"
+                    class="minimal-button ripple-button"
+                    type="button"
+                    aria-label="Close letter"
+                >
+                    ×
+                </button>
+
+            </div>
+
+
+            <article
+                id="letterScroll"
+                class="letter-scroll"
+                tabindex="0"
+            >
+
+                <div class="letter-card-container">
+
+                    <div class="letter-top-decoration">
+                        <span></span>
+                        <i>♥</i>
+                        <span></span>
+                    </div>
+
+                    <p
+                        id="letterEyebrow"
+                        class="eyebrow"
+                    ></p>
+
+                    <h2 id="letterTitle"></h2>
+
+                    <p
+                        id="letterSubtitle"
+                        class="letter-subtitle"
+                    ></p>
+
+                    <div
+                        id="letterBody"
+                        class="letter-body"
+                    ></div>
+
+                    <div class="letter-signature">
+                        — Shareef
+                    </div>
+
+                    <div class="letter-bottom-decoration">
+                        <span>♥</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+        </section>
+
+
+        <!-- =====================================================
+             PASSWORD MODAL
+        ====================================================== -->
+
+        <div
+            id="passwordModal"
+            class="modal-overlay"
+            hidden
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="passwordModalTitle"
+        >
+
+            <div class="password-modal">
+
+                <button
+                    id="passwordClose"
+                    class="modal-close ripple-button"
+                    type="button"
+                    aria-label="Close password window"
+                >
+                    ×
+                </button>
+
+                <div class="modal-heart" aria-hidden="true">
+                    ♡
+                </div>
+
+                <p class="eyebrow">
+                    A small key
+                </p>
+
+                <h2 id="passwordModalTitle">
+                    This one is meant to be opened gently.
+                </h2>
+
+                <p>
+                    Enter the password ❤️
+                </p>
+
+                <form id="passwordForm">
+
+                    <div class="password-input-wrapper">
+
+                        <input
+                            id="passwordInput"
+                            type="password"
+                            inputmode="numeric"
+                            autocomplete="off"
+                            maxlength="12"
+                            placeholder="Enter password"
+                            aria-label="Letter password"
+                            required
+                        >
+
+                        <button
+                            id="togglePassword"
+                            type="button"
+                            class="show-password"
+                            aria-label="Show password"
+                        >
+                            Show
+                        </button>
+
+                    </div>
+
+                    <p
+                        id="passwordError"
+                        class="password-error"
+                        aria-live="polite"
+                    ></p>
+
+                    <button
+                        class="premium-button unlock-button ripple-button"
+                        type="submit"
+                    >
+                        UNLOCK <span>♥</span>
+                    </button>
+
+                </form>
+
+                <p class="security-note">
+                    This is only a front-end personal experience,
+                    not real security.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- =====================================================
+             JUST FOR YOU EXPERIENCE
+        ====================================================== -->
+
+        <section
+            id="heartScreen"
+            class="screen heart-screen"
+            hidden
+            aria-labelledby="heartExperienceTitle"
+        >
+
+            <div
+                id="heartParticleField"
+                class="heart-particle-field"
+                aria-hidden="true"
+            ></div>
+
+
+            <!-- INTRO -->
+
+            <div
+                id="heartIntro"
+                class="heart-intro"
+            >
+
+                <div class="tiny-intro-heart">
+                    ♥
+                </div>
+
+                <p class="heart-intro-small">
+                    This one doesn't need a password...
+                </p>
+
+                <h2 id="heartExperienceTitle">
+                    It's just for you. <span>❤️</span>
+                </h2>
+
+            </div>
+
+
+            <!-- MAIN HEART -->
+
+            <div
+                id="heartExperience"
+                class="heart-experience"
+            >
+
+                <div class="heart-instruction">
+                    Touch the heart...
+                </div>
+
+                <div
+                    id="giantHeart"
+                    class="giant-heart"
+                    role="button"
+                    tabindex="0"
+                    aria-label="Touch the glowing heart"
+                >
+
+                    <div class="heart-shine"></div>
+                    <div class="heart-inner-glow"></div>
+
+                    <div
+                        id="heartOrbit"
+                        class="heart-orbit"
+                        aria-hidden="true"
+                    >
+                    </div>
+
+                </div>
+
+                <p
+                    id="heartResponse"
+                    class="heart-response"
+                    aria-live="polite"
+                ></p>
+
+                <p
+                    id="heartYours"
+                    class="heart-yours"
+                ></p>
+
+            </div>
+
+
+            <!-- HEART POINTS -->
+
+            <div
+                id="heartPoints"
+                class="heart-points"
+                aria-hidden="false"
+            ></div>
+
+
+            <!-- FINAL MESSAGE -->
+
+            <div
+                id="finalHeartMessage"
+                class="final-heart-message"
+                aria-live="polite"
+            >
+
+                <p class="final-message-main">
+                    Some things don't need to be explained.
+                </p>
+
+                <p class="final-message-sub">
+                    They just need to be felt. ❤️
+                </p>
+
+                <span>
+                    — Shareef
+                </span>
+
+            </div>
+
+
+            <!-- BACK -->
+
+            <button
+                id="heartBackBtn"
+                class="heart-back-button ripple-button"
+                type="button"
+            >
+                ← Back to the letters
+            </button>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================================================
+         JAVASCRIPT
+    ========================================================== -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>
